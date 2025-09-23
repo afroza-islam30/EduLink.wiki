@@ -12,7 +12,8 @@
 * Register & Login:
 * Tutor Dashboard:
 ![Tutor Dashboard](images/dashboard.jpg)
-* Guardian Dashboard  
+* Guardian Dashboard:
+![guardian dashboard](images/guardian.jpg)  
 
 **4. User Interface:**
 * Guardian UI:
