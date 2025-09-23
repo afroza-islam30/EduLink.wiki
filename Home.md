@@ -11,7 +11,7 @@
 **3. Project flow screens:**
 
 * Project Flow Chart:
-![project flow chart](images/project_flow_chart.jpg) 
+![project_flow_chart](images/project_flow_chart.jpg) 
 * Register & Login:
 * Tutor Dashboard:
 ![Tutor Dashboard](images/dashboard.jpg)
