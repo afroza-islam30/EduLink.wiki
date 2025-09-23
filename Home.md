@@ -9,6 +9,7 @@
 **2. Project Overview:** EduLink is an online tuition media platform where Guardians, Tutors, and Admins can register and sign in. Guardians can post tuition jobs, view tutors, and shortlist them. Tutors can apply for tuition jobs, and upon successful hiring, they pay a 30% media fee of their first month’s salary. Admins act as intermediaries between tutors and guardians, ensuring smooth communication since they cannot contact each other directly.
 
 **3. Project flow screens:**
+
 *Project Flow Chart:
 ![project flow chart](images/project flow chart.jpg) 
 * Register & Login:
