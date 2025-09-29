@@ -1,3 +1,4 @@
+
 **1. Team and Ttitle:**
 * Project Title: EduLink
 * Team Members:
@@ -46,4 +47,8 @@
   * Notification alert for new job posting
   * Confirmation alert when a tutor is hired
   * Payment success sound
+
+**Meeting Minutes:**
+
+<img width="646" height="400" alt="Screenshot 2025-09-28 235440" src="https://github.com/user-attachments/assets/3196a79c-6a7b-4d3e-8dec-6db126ded2b4" />
   
