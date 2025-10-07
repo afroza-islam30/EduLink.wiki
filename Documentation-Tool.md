@@ -1,0 +1,1 @@
+The documentation tool used for this project is JSDoc. 
