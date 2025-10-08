@@ -1,4 +1,4 @@
-The documentation tool used for this project is JSDoc. 
+The documentation tool used for this project is JSDoc. [Click here to view the file](https://github.com/afroza-islam30/EduLink/blob/main/Documentation%20tool.pdf) 
 # JSDoc Installation Guide
 
 JSDoc is a tool used for generating documentation from JavaScript code. Below is the installation process for **Windows**, **macOS**, and **Linux**.
