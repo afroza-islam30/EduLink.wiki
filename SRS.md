@@ -1,1 +1,1 @@
-[SRS](srs.pdf)
+[SRS](https://github.com/afroza-islam30/EduLink/blob/main/srs.pdf)
