@@ -1,4 +1,4 @@
-
+# Project Details
 **1. Team and Ttitle:**
 * Project Title: EduLink
 * Team Members:
@@ -47,7 +47,6 @@
   * Notification alert for new job posting
   * Confirmation alert when a tutor is hired
   * Payment success sound
-** SRS:
 
 **Meeting Minutes:**
 
