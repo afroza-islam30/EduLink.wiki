@@ -1,1 +1,1 @@
-[SRS](https://github.com/user-attachments/files/22760058/srs.pdf)
+[Click here to view the coding standard](https://github.com/afroza-islam30/EduLink/blob/main/EduLink_Coding_Standards.pdf)
