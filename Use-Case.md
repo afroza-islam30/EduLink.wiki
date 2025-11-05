@@ -1,12 +1,9 @@
 #  Use Case Diagram Explanation – Tutoring Platform
 
----
 
 ## 1. Overview
 The **Tutoring Platform** facilitates smooth interaction between **Guardians (parents)** and **Tutors** by enabling both parties to connect, manage tuition requests, and track application progress.  
 The system ensures secure access through **login/signup** features and supports two major user roles — **Guardian** and **Tutor**, each having distinct yet interconnected functionalities.
-
----
 
 ## 2. Actors
 
@@ -28,8 +25,6 @@ The Tutor represents individuals offering teaching services.
 - Applying for suitable tuition opportunities  
 - Tracking application status  
 
----
-
 ## 3. Common Use Cases
 
 ### 1. Login
@@ -43,8 +38,6 @@ The Tutor represents individuals offering teaching services.
 **Actors:** Guardian, Tutor  
 **Includes:** Validation of email, password, and profile details.  
 **Goal:** Add new users to the platform’s database.
-
----
 
 ## 4. Guardian Use Cases
 
@@ -77,8 +70,6 @@ The Tutor represents individuals offering teaching services.
 **Description:** Guardians provide feedback and ratings for hired tutors.  
 **Goal:** Improve accountability and help future guardians choose quality tutors.
 
----
-
 ## 5. Tutor Use Cases
 
 ### 10. Manage Account
@@ -104,8 +95,6 @@ The Tutor represents individuals offering teaching services.
 ### 14. View Application Status
 **Description:** Tutors track whether their applications are pending, accepted, or rejected.  
 **Goal:** Keep tutors informed about their application progress.
-
----
 
 ## 6. Relationships and Interactions
 
