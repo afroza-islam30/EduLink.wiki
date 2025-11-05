@@ -1,4 +1,4 @@
-# 🧩 Use Case Diagram Explanation – Tutoring Platform
+#  Use Case Diagram Explanation – Tutoring Platform
 
 ---
 
@@ -10,7 +10,7 @@ The system ensures secure access through **login/signup** features and supports 
 
 ## 2. Actors
 
-### 👨‍👩‍👧 Guardian
+###  Guardian
 The Guardian represents parents or individuals seeking tutors for students.
 
 **Key responsibilities:**
@@ -19,7 +19,7 @@ The Guardian represents parents or individuals seeking tutors for students.
 - Reviewing tutor applications  
 - Hiring tutors and providing feedback  
 
-### 👨‍🏫 Tutor
+###  Tutor
 The Tutor represents individuals offering teaching services.
 
 **Key responsibilities:**
