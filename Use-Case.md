@@ -1,8 +1,8 @@
-#  Use Case Diagram Explanation – Tutoring Platform
+#  Use Case Diagram  – EduLink Platform
 
 
 ## 1. Overview
-The **Tutoring Platform** facilitates smooth interaction between **Guardians (parents)** and **Tutors** by enabling both parties to connect, manage tuition requests, and track application progress.  
+The **EduLink Platform** facilitates smooth interaction between **Guardians (parents)** and **Tutors** by enabling both parties to connect, manage tuition requests, and track application progress.  
 The system ensures secure access through **login/signup** features and supports two major user roles — **Guardian** and **Tutor**, each having distinct yet interconnected functionalities.
 
 ## 2. Actors
