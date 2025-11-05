@@ -103,5 +103,3 @@ The Tutor represents individuals offering teaching services.
 | `<<include>>` | Indicates mandatory dependency where one use case always uses another. | Login `<<include>>` Signup |
 | `<<extends>>` | Represents optional or conditional behavior. | “Filter & Job Board” `<<extends>>` “Browse Job Board” |
 | `<<interacts with>>` | Indicates collaboration between actors or cross-functional cases. | Guardian “Select/Hire Tutor” interacts with Tutor “Apply to Tuitions” |
-
----
