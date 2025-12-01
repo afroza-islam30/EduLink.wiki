@@ -60,3 +60,30 @@
 
 ![tuition job board](https://github.com/user-attachments/assets/122c84df-e839-46ca-ab95-376888a439a9)
 
+
+
+** Post Tution Request:**
+
+<img width="1393" height="841" alt="post tution" src="https://github.com/user-attachments/assets/aaad6e46-34cc-4f90-8ad9-bb953a959947" />
+
+
+<img width="1401" height="842" alt="post tution2" src="https://github.com/user-attachments/assets/1b0fc0bf-5178-49a0-a20b-6e257ae3d82d" />
+
+** Search and Browse Tutors:**
+
+<img width="1435" height="838" alt="browse tutor" src="https://github.com/user-attachments/assets/bc1d3dfb-26c6-441a-841b-1146a30ae007" />
+
+
+<img width="1437" height="853" alt="browse tutor2" src="https://github.com/user-attachments/assets/93724eaa-50d1-43d8-a370-536baeb430c7" />
+
+
+** Review Tutor Application:**
+
+
+<img width="1392" height="848" alt="review application" src="https://github.com/user-attachments/assets/cfb12c31-8db9-4c68-bdbe-b36b40150ce1" />
+
+
+<img width="1395" height="837" alt="review application2" src="https://github.com/user-attachments/assets/3428731f-f0c2-4593-a108-50aa71e04adf" />
+
+
+<img width="1402" height="828" alt="review application3" src="https://github.com/user-attachments/assets/a2b8e111-87ac-4067-8674-9a9f9565cbbd" />
