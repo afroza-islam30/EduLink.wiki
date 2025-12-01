@@ -2,11 +2,11 @@
 
 ## Start Time: 8:00 AM
 
-##End Time: 8:40 AM
+## End Time: 8:40 AM
 
-##Location: BUP Library
+## Location: BUP Library
 
-##Discussion Summary
+## Discussion Summary
 
 Afroza will handle Signup, Login, Dashboard, and Manage Account features for both UI and use-case descriptions.
 
@@ -30,7 +30,7 @@ Use case descriptions must match the vertical use case diagram exactly.
 
 All members must update their progress in Trello.
 
-##Decisions Made
+## Decisions Made
 
 ##Architectural Pattern Selected: MVC & ECB
 
