@@ -5,28 +5,14 @@ Attendees: Fahmida, Noman, Afroza, Mim
 
 Agenda Items
 
-Finalize Project Name
+Finalize project name
 
-Decide on a suitable and meaningful project title.
+Decide programming language
 
-Choose Programming Language
+Confirm platform and user roles
 
-Select the main language for development based on project needs.
+Assign tasks for coding standards
 
-Confirm Platform and User Roles
+Assign documentation responsibilities
 
-Discuss target platform (web/mobile).
-
-Identify primary system users and their permission levels.
-
-Assign Coding Standard Responsibilities
-
-Determine who will research and propose coding conventions.
-
-Assign Documentation Responsibilities
-
-Allocate members to prepare documentation tools and structure.
-
-Set Deadline for User Story Submission
-
-Allocate timelines for each team member to complete user stories for the SRS.
+Set deadline for user story writing
