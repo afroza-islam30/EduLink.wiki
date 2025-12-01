@@ -1,57 +1,32 @@
-Meeting Agenda – 1
+Meeting Agenda — 10/09/2025
 
-Date/Location: 10 September 2025 at 10:30 AM in Discord
+Date/Location: 10 September 2025, BUP Library
+Attendees: Fahmida, Noman, Afroza, Mim
 
-Information Updates / Reminders
+Agenda Items
 
-Over the next weeks, the team will complete the Software Requirements Specification (SRS).
+Finalize Project Name
 
-All members must be familiar with:
+Decide on a suitable and meaningful project title.
 
-Git
+Choose Programming Language
 
-GitHub Wikis
+Select the main language for development based on project needs.
 
-Trello
+Confirm Platform and User Roles
 
-Discord
+Discuss target platform (web/mobile).
 
-Decisions Needed
+Identify primary system users and their permission levels.
 
-Finalize the documentation tool to be used.
+Assign Coding Standard Responsibilities
 
-Finalize the coding standard for the project.
+Determine who will research and propose coding conventions.
 
-Assign members to research documentation tools and coding standards.
+Assign Documentation Responsibilities
 
-Decide who will create and maintain the project GitHub repository.
+Allocate members to prepare documentation tools and structure.
 
-Confirm the status of the user stories for SRS.
+Set Deadline for User Story Submission
 
-Select the project database (e.g., MySQL, MongoDB).
-
-Set a clear deadline for completing all user stories.
-
-General Items
-
-A Trello board is required for task tracking.
-
-Columns need to be finalized.
-
-One member will create the board and invite others.
-
-A Discord workspace is needed for tracking team activity.
-
-Channels for specific topics will be created.
-
-Members must be added via email invitations.
-
-A GitHub repository is required for the project.
-
-One member will create the repo and invite all team members.
-
-GitHub Wiki pages will be used to document project details.
-
-Assign 1–2 members to research coding standards (at least 2 options).
-
-Assign 1–2 members to research documentation tools (1–2 tools with usage, advantages, disadvantages).
+Allocate timelines for each team member to complete user stories for the SRS.
