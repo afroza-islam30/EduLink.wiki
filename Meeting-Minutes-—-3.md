@@ -32,37 +32,37 @@ All members must update their progress in Trello.
 
 ## Decisions Made
 
-##Architectural Pattern Selected: MVC & ECB
+## Architectural Pattern Selected: MVC & ECB
 
-##UI Design Responsibility: Each member will design UI for their assigned use cases
+## UI Design Responsibility: Each member will design UI for their assigned use cases
 
-##Use Case Documentation: Each member will write detailed descriptions for their assigned modules
+## Use Case Documentation: Each member will write detailed descriptions for their assigned modules
 
 Afroza’s Module Confirmed: Signup, Login, Dashboard, Manage Account
 
-##Wireframe Tool: Figma (agreed by all)
+## Wireframe Tool: Figma (agreed by all)
 
-##Action Items
+## Action Items
 
-##Use Case Documentation
+## Use Case Documentation
 
 Assigned To: All Members
 
 Deadline: 10/11/2025
 
-##UI Wireframes (Figma)
+## UI Wireframes (Figma)
 
 Assigned To: All Members
 
 Deadline: 12/11/2025
 
-##Architectural Pattern Summary (MVC Explanation)
+## Architectural Pattern Summary (MVC Explanation)
 
 Assigned To: Afroza
 
 Deadline: 08/11/2025
 
-##Upload Progress to Trello & GitHub Wiki
+## Upload Progress to Trello & GitHub Wiki
 
 Assigned To: Everyone
 
