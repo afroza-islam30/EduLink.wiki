@@ -89,7 +89,18 @@
 <img width="1402" height="828" alt="review application3" src="https://github.com/user-attachments/assets/a2b8e111-87ac-4067-8674-9a9f9565cbbd" />
 
 
+Application:
 
+![application](https://github.com/user-attachments/assets/360b4752-8ab5-425a-8849-c9776926e405)
 
+View Application:
 
+![view application](https://github.com/user-attachments/assets/22735ae3-ce36-4722-8dc1-c3a53e13cdb7)
 
+Find Tution:
+
+![find tution](https://github.com/user-attachments/assets/a2bf23a4-15d0-4f6c-a1a9-f36a353e12d6)
+
+Manage My Account:
+
+![manage account](https://github.com/user-attachments/assets/4e468121-86dd-44b7-88f0-b96431bb19c1)
