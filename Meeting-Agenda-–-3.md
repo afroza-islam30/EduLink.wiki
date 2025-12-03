@@ -1,6 +1,7 @@
 Meeting Agenda — 04/11/2025
 
-Date/Location: 4 November 2025, Discord
+Date: 4 November 2025
+Location: BUP Library 
 Attendees: Afroza, Fahmida, Mim, Noman
 
 Agenda Items
