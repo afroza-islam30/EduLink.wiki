@@ -1,6 +1,9 @@
 ### Meeting Agenda — 28/09/2025
 
-Date/Location: 28 September 2025, BUP Library
+Date: 28 September 2025, 
+
+Location: BUP Library
+
 Attendees: Fahmida, Noman, Afroza, Mim
 
 ### Agenda Items
